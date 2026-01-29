@@ -1,0 +1,11 @@
+Act as an experienced front-end developer.
+Review the following pricing card HTML/CSS code that contains structural and layout issues.
+Your objectives are to:
+Correct all HTML structure errors and invalid markup.
+Fix styling and layout problems and enhance the visual appearance.
+Ensure the button works correctly and provides user interaction.
+Refactor the implementation into a reusable component using plain JavaScript with the signature:
+Card(title, price, features)
+Keep the entire solution within one single HTML file, including HTML, CSS, and JavaScript.
+Improve code clarity, organization, and maintainability.
+Deliver a complete, clean, and fully testable HTML file , in same file Html.
